@@ -1,2 +1,1 @@
 Bit-K is a global investment project with more than 7 types of applications that are utilized on blockchain-based including Lottery, Investment, Exchange, Casino, Forex, and Binary option, which is committed to bringing investors the highest profits.
-[Bit-K](https://bit-k.club/)| The Blockchain based investment platform
